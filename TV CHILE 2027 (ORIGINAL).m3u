@@ -1,0 +1,115 @@
+#EXTM3U
+ 
+#EXTM3U 
+_______________________________
+
+* CHILE *
+
+#EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/452_TVN.png" group-title="CHILE" tvg-name="TVN HD (Nacional)" logo="https://cdn.m3u.cl/logo/452_TVN.png",TVN HD (Nacional) [Geo-Blocked] [Opción 2]
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:network-caching=5000
+http://190.119.112.28:8000/play/a05w/index.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/452_TVN.png" group-title="CHILE" tvg-name="TVN HD (Nacional)" logo="https://cdn.m3u.cl/logo/452_TVN.png",TVN HD (Nacional) [Geo-Blocked] [Opción 5]
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:network-caching=5000
+http://190.119.168.226:4000/play/a0e4/index.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/452_TVN.png" group-title="CHILE" tvg-name="TVN HD (Nacional)" logo="https://cdn.m3u.cl/logo/452_TVN.png",TVN HD (Nacional) [Geo-Blocked] [Opción 4]
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:network-caching=5000
+http://181.225.68.39:20600/play/a03f/index.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/452_TVN.png" group-title="CHILE" tvg-name="TVN HD (Nacional)" logo="https://cdn.m3u.cl/logo/452_TVN.png",TVN HD (Nacional) [Geo-Blocked] [Opción 3]
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:network-caching=5000
+http://181.79.89.25:8000/play/a031
+#EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/452_TVN.png" group-title="CHILE" tvg-name="TVN HD (Nacional)" logo="https://cdn.m3u.cl/logo/452_TVN.png",TVN HD (Nacional) [Geo-Blocked] [Opción 7]
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:network-caching=5000
+http://190.108.83.69:8000/play/a03f/index.m3u8
+#EXTINF:0 type="stream" channelId="3174" name="TVN HD (Nacional)" group="CHILE" group-title="CHILE" logo="https://cdn.m3u.cl/logo/452_TVN.png" tvg-name="TVN HD (Nacional)" tvg-logo="https://cdn.m3u.cl/logo/452_TVN.png",TVN HD (Nacional) [Geo-Blocked] [Opción 9]
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:network-caching=5000
+http://200.59.191.177:8000/play/a0oc/index.m3u8?hls
+#EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/452_TVN.png" group-title="CHILE" tvg-name="TVN HD (Nacional)" logo="https://cdn.m3u.cl/logo/452_TVN.png",TVN HD (Nacional) [Geo-Blocked]
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:network-caching=5000
+https://iptv.bitred.cl/tvn/index.m3u8
+
+
+
+#EXTM3U
+#EXTINF:0 type="stream" channelId="-1" group-title="CHILE" logo="https://i.ibb.co/hFJ441F/mega.jpg" tvg-name="Mega HD (Nacional)" tvg-logo="https://i.ibb.co/hFJ441F/mega.jpg",Mega HD (Nacional)
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:network-caching=5000
+https://unlimited1-cl-isp.dps.live/mega/mega.smil/playlist.m3u8
+#EXTINF:0 type="stream" channelId="2819" name="Mega" group-title="CHILE" logo="https://cdn.m3u.cl/logo/455_Mega.png" tvg-logo="https://cdn.m3u.cl/logo/455_Mega.png",Mega ✪ | CL
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:network-caching=5000
+https://unlimited2-cl-isp.dps.live/mega/mega.smil/playlist.m3u8?PlaylistM3UCL
+#EXTINF:0 type="stream" channelId="-1" group-title="CHILE" logo="https://i.ibb.co/hFJ441F/mega.jpg" tvg-name="Mega HD (Nacional)" tvg-logo="https://i.ibb.co/hFJ441F/mega.jpg",Mega HD (Nacional) [Opción 2]
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:network-caching=5000
+http://190.108.83.69:8000/play/a03m/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/hFJ441F/mega.jpg" group-title="CHILE" tvg-name="Mega HD (Nacional)" logo="https://i.ibb.co/hFJ441F/mega.jpg",Mega HD (Nacional) [Opción 3]
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:network-caching=5000
+http://177.93.59.25:19000/play/a011
+#EXTINF:0 type="stream" channelId="-1" group-title="CHILE" logo="https://i.ibb.co/hFJ441F/mega.jpg" tvg-name="Mega HD (Nacional)" tvg-logo="https://i.ibb.co/hFJ441F/mega.jpg",Mega HD (Nacional) [Opción 4]
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:network-caching=5000
+http://200.59.191.177:8000/play/a0pv/index.m3u8?hls
+
+
+
+#EXTINF:0 type="stream" channelId="-1" group-title="CHILE" logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Chilevisi%C3%B3n_%282018-%29.png/1280px-Chilevisi%C3%B3n_%282018-%29.png" tvg-name="ChileVisión HD (Geo-Blocked)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Chilevisi%C3%B3n_%282018-%29.png/1280px-Chilevisi%C3%B3n_%282018-%29.png",ChileVisión HD (Geo-Blocked) [Opción 5]
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:network-caching=5000
+http://origin.dpsgo.com/ssai/event/R6cwOFyHQXaW6-kMcfWYKA/master.m3u8
+#EXTINF:0 type="stream" channelId="3037" group-title="CHILE" logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Chilevisi%C3%B3n_%282018-%29.png/1280px-Chilevisi%C3%B3n_%282018-%29.png" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Chilevisi%C3%B3n_%282018-%29.png/1280px-Chilevisi%C3%B3n_%282018-%29.png",ChileVisión SD (Nacional) [Opc.5]
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:network-caching=5000
+http://181.79.87.130:8000/play/a0cy/index.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Chilevisi%C3%B3n_%282018-%29.png/1280px-Chilevisi%C3%B3n_%282018-%29.png" group-title="CHILE" tvg-name="ChileVisión HD (Geo-Blocked)" logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Chilevisi%C3%B3n_%282018-%29.png/1280px-Chilevisi%C3%B3n_%282018-%29.png",ChileVisión HD (Geo-Blocked) [Opción 3]
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:network-caching=5000
+https://redirector.dps.live/hls/chv/playlist.m3u8
+#EXTINF:0 type="stream" channelId="-1" group-title="CHILE" logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Chilevisi%C3%B3n_%282018-%29.png/1280px-Chilevisi%C3%B3n_%282018-%29.png" tvg-name="ChileVisión HD (Geo-Blocked)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Chilevisi%C3%B3n_%282018-%29.png/1280px-Chilevisi%C3%B3n_%282018-%29.png",ChileVisión HD (Geo-Blocked)
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:network-caching=5000
+https://redirector.rudo.video/hls-video/10b92cafdf3646cbc1e727f3dc76863621a327fd/chv/chv.smil/playlist.m3u8
+#EXTINF:0 type="stream" channelId="-1" group-title="CHILE" logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Chilevisi%C3%B3n_%282018-%29.png/1280px-Chilevisi%C3%B3n_%282018-%29.png" tvg-name="ChileVisión HD (Geo-Blocked)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Chilevisi%C3%B3n_%282018-%29.png/1280px-Chilevisi%C3%B3n_%282018-%29.png",ChileVisión HD (Geo-Blocked) [Opción 2]
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:network-caching=5000
+http://181.78.79.131:8000/play/a0r0
+#EXTINF:0 type="stream" channelId="3037" name="CHV" group-title="CHILE" logo="https://cdn.m3u.cl/logo/1569_CHV.png" tvg-logo="https://cdn.m3u.cl/logo/1569_CHV.png",CHV ✪ | CL
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:network-caching=5000
+https://redirector.rudo.video/hls-video/10b92cafdf3646cbc1e727f3dc76863621a327fd/chv/chv.smil/playlist.m3u8?PlaylistM3UCL
+
+
+
+#EXTINF:0 type="stream" channelId="-1" group-title="CHILE" logo="https://cdn.m3u.cl/logo/457_Canal_13.png" tvg-logo="https://cdn.m3u.cl/logo/457_Canal_13.png" tvg-name="Canal 13 HD (Nacional)(Geo-Blocked)",Canal 13 HD (Nacional)(Geo-Blocked)
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:network-caching=5000
+https://redirector.dps.live/hls/13cl/playlist.m3u8?ChileTv
+#EXTINF:-1 tvg-logo="https://i.ibb.co/JWbkFrrC/Canal-13-2018.png" group-title="CHILE" tvg-name="Canal 13 HD (Nacional)(Geo-Blocked)" logo="https://i.ibb.co/JWbkFrrC/Canal-13-2018.png",Canal 13 HD (Nacional)(Geo-Blocked) [Opción 3]
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:network-caching=5000
+http://190.60.41.207:7025/play/a08p/index.m3u8
+#EXTINF:0 type="stream" channelId="-1" name="Canal 13" group-title="CHILE" logo="https://cdn.m3u.cl/logo/457_Canal_13.png" tvg-name="Canal 13 ✪ | CL" tvg-logo="https://cdn.m3u.cl/logo/457_Canal_13.png",Canal 13 ✪ | CL
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:network-caching=5000
+https://redirector.dps.live/hls/13cl/playlist.m3u8?PlaylistM3UCL
+#EXTINF:0 type="stream" channelId="-1" group-title="CHILE" logo="https://i.ibb.co/JWbkFrrC/Canal-13-2018.png" tvg-logo="https://i.ibb.co/JWbkFrrC/Canal-13-2018.png" tvg-name="Canal 13 HD (Nacional)(Geo-Blocked)",Canal 13 HD (Nacional)(Geo-Blocked) [Opción 6]
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:network-caching=5000
+http://181.79.87.131:8000/play/a0ef/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/JWbkFrrC/Canal-13-2018.png" group-title="CHILE" tvg-name="Canal 13 HD (Nacional)(Geo-Blocked)" logo="https://i.ibb.co/JWbkFrrC/Canal-13-2018.png",Canal 13 HD (Nacional)(Geo-Blocked) [Opción 2]
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:network-caching=5000
+http://181.174.231.129:8000/play/a0lk
+
+_______________________________
+
+* PELICULAS *
+
+	
