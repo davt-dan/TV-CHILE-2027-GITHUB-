@@ -112,4 +112,87 @@ _______________________________
 
 * PELICULAS *
 
-	
+#EXTINF:-1 tvg-id="HBOFamily.gt" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/HBO_Family.svg/960px-HBO_Family.svg.png" group-title="Películas" tvg-name="HBO Family HD" logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/HBO_Family.svg/960px-HBO_Family.svg.png",HBO Family HD
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:network-caching=5000
+http://168.194.103.219:2550/play/a04v/index.m3u8
+#EXTINF:0 type="stream" channelId="2584" group-title="Películas" logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/HBO_Family.svg/960px-HBO_Family.svg.png" tvg-name="HBO Family HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/HBO_Family.svg/960px-HBO_Family.svg.png" tvg-id="HBOFamily.gt",HBO Family HD [Opción 2]
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:network-caching=5000
+http://190.60.59.60:8000/play/a0tn/index.m3u8
+#EXTINF:0 type="stream" channelId="2584" group-title="Películas" logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/HBO_Family.svg/960px-HBO_Family.svg.png" tvg-name="HBO Family HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/HBO_Family.svg/960px-HBO_Family.svg.png" tvg-id="HBOFamily.gt",HBO Family HD [Opción 5]
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:network-caching=5000
+http://201.174.175.3:8000/play/a0y3/index.m3u8?hls
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/HBO_Family.svg/960px-HBO_Family.svg.png" group-title=group-title="Películas" tvg-name="HBO Family HD" logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/HBO_Family.svg/960px-HBO_Family.svg.png" tvg-id="HBOFamily.gt",HBO Family HD [Opción 3]
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:network-caching=5000
+http://190.108.83.69:8000/play/a03x/index.m3u8
+#EXTINF:-1 tvg-id="PublicDirect.c9a179f36540c93c7e6a67b6" group-title="Películas" tvg-logo="https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/hbo-familia/hbo-family.png",HBO Family (Extra)
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:network-caching=5000
+http://138.59.177.78:9999/play/a097/index.m3u8
+
+
+
+#EXTINF:0 type="stream" channelId="284" group-title="Películas" logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/CinecanalLA.png/960px-CinecanalLA.png" tvg-name="Cinecanal HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/CinecanalLA.png/960px-CinecanalLA.png",Cinecanal HD
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:network-caching=5000
+http://181.78.21.38:8000/play/a09o/index.m3u8
+#EXTINF:-1 group-title="Películas" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/CinecanalLA.png/960px-CinecanalLA.png" tvg-name="Cinecanal HD" logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/CinecanalLA.png/960px-CinecanalLA.png",Cinecanal HD [Opción 2]
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:network-caching=5000
+http://190.108.83.69:8000/play/a048/index.m3u8
+#EXTINF:0 type="stream" channelId="-1" group-title="Películas" logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/CinecanalLA.png/960px-CinecanalLA.png" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/CinecanalLA.png/960px-CinecanalLA.png",Cinecanal Pacific (1080p)
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:network-caching=5000
+http://138.121.15.230:9002/CINECANAL/index.m3u8
+#EXTINF:0 type="stream" channelId="284" group-title="Películas" logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/CinecanalLA.png/960px-CinecanalLA.png" tvg-name="Cinecanal HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/CinecanalLA.png/960px-CinecanalLA.png",Cinecanal HD [Opción 4]
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:network-caching=5000
+http://181.119.177.253:8000/play/a0eh/index.m3u8
+#EXTINF:-1 group-title="Películas" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/CinecanalLA.png/960px-CinecanalLA.png" tvg-name="Cinecanal HD" logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/CinecanalLA.png/960px-CinecanalLA.png",Cinecanal HD [Opción 3]
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:network-caching=5000
+http://186.148.196.100:8000/play/a02o
+
+
+
+#EXTINF:-1 tvg-id="Cinemax.sv" group-title="Películas" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/cd/Cinemax_logo.png" tvg-name="Cinemax SD" logo="https://upload.wikimedia.org/wikipedia/commons/c/cd/Cinemax_logo.png",Cinemax SD
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:network-caching=5000
+http://190.61.43.120:45000/play/a07b/index.m3u8
+#EXTINF:-1 group-title="Películas" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/cd/Cinemax_logo.png" tvg-name="Cinemax SD" logo="https://upload.wikimedia.org/wikipedia/commons/c/cd/Cinemax_logo.png" tvg-id="Cinemax.sv",Cinemax SD [Opción 2]
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:network-caching=5000
+http://200.59.191.177:8000/play/a0pk/index.m3u8?hls
+#EXTINF:-1 group-title="Películas" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/cd/Cinemax_logo.png" tvg-name="Cinemax SD" logo="https://upload.wikimedia.org/wikipedia/commons/c/cd/Cinemax_logo.png" tvg-id="Cinemax.sv",Cinemax SD [Opción 3]
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:network-caching=5000
+http://190.108.83.69:8000/play/a06s/index.m3u8
+#EXTINF:0 type="stream" channelId="1326" group-title="Películas" logo="https://upload.wikimedia.org/wikipedia/commons/c/cd/Cinemax_logo.png" tvg-name="Cinemax SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/cd/Cinemax_logo.png" tvg-id="Cinemax.sv",Cinemax SD [Opción 6]
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:network-caching=5000
+http://181.119.177.253:8000/play/a0ei/index.m3u8
+
+
+
+#EXTINF:-1 tvg-id="Cinemax.sv" group-title="Películas" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/cd/Cinemax_logo.png" tvg-name="Cinemax SD" logo="https://upload.wikimedia.org/wikipedia/commons/c/cd/Cinemax_logo.png",Cinemax SD
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:network-caching=5000
+http://190.61.43.120:45000/play/a07b/index.m3u8
+#EXTINF:-1 group-title="Películas" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/cd/Cinemax_logo.png" tvg-name="Cinemax SD" logo="https://upload.wikimedia.org/wikipedia/commons/c/cd/Cinemax_logo.png" tvg-id="Cinemax.sv",Cinemax SD [Opción 2]
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:network-caching=5000
+http://200.59.191.177:8000/play/a0pk/index.m3u8?hls
+#EXTINF:-1 group-title="Películas" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/cd/Cinemax_logo.png" tvg-name="Cinemax SD" logo="https://upload.wikimedia.org/wikipedia/commons/c/cd/Cinemax_logo.png" tvg-id="Cinemax.sv",Cinemax SD [Opción 3]
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:network-caching=5000
+http://190.108.83.69:8000/play/a06s/index.m3u8
+#EXTINF:0 type="stream" channelId="1326" group-title="Películas" logo="https://upload.wikimedia.org/wikipedia/commons/c/cd/Cinemax_logo.png" tvg-name="Cinemax SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/cd/Cinemax_logo.png" tvg-id="Cinemax.sv",Cinemax SD [Opción 6]
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:network-caching=5000
+http://181.119.177.253:8000/play/a0ei/index.m3u8
+
+
+
