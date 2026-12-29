@@ -110,6 +110,18 @@ http://181.174.231.129:8000/play/a0lk
 
 _______________________________
 
+
+#EXTINF:0 type="stream" channelId="-1" group-title="Documentales" logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png" tvg-name="Discovery ID HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png",Discovery ID HD [Opción 6]
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:network-caching=5000
+http://181.119.177.253:8000/play/a0cv/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png" group-title="Documentales" tvg-name="Discovery ID HD" logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png",Discovery ID HD [Opción 4]
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:network-caching=5000
+http://186.33.7.209:8010/play/a049/index.m3u8
+_______________________________
+
 * PELICULAS *
 
 #EXTINF:-1 tvg-id="HBOFamily.gt" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/HBO_Family.svg/960px-HBO_Family.svg.png" group-title="Películas" tvg-name="HBO Family HD" logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/HBO_Family.svg/960px-HBO_Family.svg.png",HBO Family HD
@@ -124,7 +136,7 @@ http://190.60.59.60:8000/play/a0tn/index.m3u8
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:network-caching=5000
 http://201.174.175.3:8000/play/a0y3/index.m3u8?hls
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/HBO_Family.svg/960px-HBO_Family.svg.png" group-title=group-title="Películas" tvg-name="HBO Family HD" logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/HBO_Family.svg/960px-HBO_Family.svg.png" tvg-id="HBOFamily.gt",HBO Family HD [Opción 3]
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/HBO_Family.svg/960px-HBO_Family.svg.png" group-title="Películas" tvg-name="HBO Family HD" logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/HBO_Family.svg/960px-HBO_Family.svg.png" tvg-id="HBOFamily.gt",HBO Family HD [Opción 3]
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:network-caching=5000
 http://190.108.83.69:8000/play/a03x/index.m3u8
@@ -177,22 +189,104 @@ http://181.119.177.253:8000/play/a0ei/index.m3u8
 
 
 
-#EXTINF:-1 tvg-id="Cinemax.sv" group-title="Películas" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/cd/Cinemax_logo.png" tvg-name="Cinemax SD" logo="https://upload.wikimedia.org/wikipedia/commons/c/cd/Cinemax_logo.png",Cinemax SD
+
+#EXTINF:0 type="stream" channelId="-1" group-title="Películas" logo="https://static.elektamedia.com/ch/entch.png" tvg-logo="https://static.elektamedia.com/ch/entch.png",ENT Channel
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:network-caching=5000
-http://190.61.43.120:45000/play/a07b/index.m3u8
-#EXTINF:-1 group-title="Películas" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/cd/Cinemax_logo.png" tvg-name="Cinemax SD" logo="https://upload.wikimedia.org/wikipedia/commons/c/cd/Cinemax_logo.png" tvg-id="Cinemax.sv",Cinemax SD [Opción 2]
+https://cdn.global.elektamedia.com/live/c7eds/ENT_Channel/SA_LIVE_hls_enc/master.m3u8
+#EXTINF:0 type="stream" channelId="-1" group-title="Películas" logo="https://static.elektamedia.com/ch/entf.png" tvg-logo="https://static.elektamedia.com/ch/entf.png",ENT Family
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:network-caching=5000
-http://200.59.191.177:8000/play/a0pk/index.m3u8?hls
-#EXTINF:-1 group-title="Películas" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/cd/Cinemax_logo.png" tvg-name="Cinemax SD" logo="https://upload.wikimedia.org/wikipedia/commons/c/cd/Cinemax_logo.png" tvg-id="Cinemax.sv",Cinemax SD [Opción 3]
+https://cdn.global.elektamedia.com/live/c7eds/ENT_Family/SA_LIVE_hls_enc/master.m3u8
+#EXTINF:-1 tvg-logo="https://www.40mediagroup.com/images/channels/ent-extreme.png" group-title="Películas" logo="https://www.40mediagroup.com/images/channels/ent-extreme.png",ENT Extreme
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:network-caching=5000
-http://190.108.83.69:8000/play/a06s/index.m3u8
-#EXTINF:0 type="stream" channelId="1326" group-title="Películas" logo="https://upload.wikimedia.org/wikipedia/commons/c/cd/Cinemax_logo.png" tvg-name="Cinemax SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/cd/Cinemax_logo.png" tvg-id="Cinemax.sv",Cinemax SD [Opción 6]
+https://cdn.40mediagroup.com/live/c7eds/Totalmusic_Concerts/SA_LIVE_hls_enc/master.m3u8
+#EXTINF:-1 tvg-logo="https://www.40mediagroup.com/images/channels/ent-comedy.png" group-title="Películas" logo="https://www.40mediagroup.com/images/channels/ent-comedy.png",ENT Comedy
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:network-caching=5000
-http://181.119.177.253:8000/play/a0ei/index.m3u8
+https://cdn.40mediagroup.com/live/c7eds/Totalmusic_Dance/SA_LIVE_hls_enc/master.m3u8
+
+
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png" group-title="Películas" tvg-name="HBO HD" logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png" tvg-id="HBO.sv",HBO HD [Opción 3]
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:network-caching=5000
+http://181.79.87.131:8000/play/a0ei/index.m3u8
+#EXTINF:-1 tvg-id="HBO.sv" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png" group-title="Películas" tvg-name="HBO HD" logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png",HBO HD [Opción 2]
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:network-caching=5000
+http://190.60.60.114:8000/play/a04d/index.m3u8
+#EXTINF:0 type="stream" channelId="1330" group-title="Películas" logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png" tvg-name="HBO HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png" tvg-id="HBO.sv",HBO HD
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:network-caching=5000
+http://186.148.196.100:8000/play/a002
+#EXTINF:0 type="stream" channelId="1330" group-title="Películas" logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png" tvg-name="HBO HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png" tvg-id="HBO.sv",HBO HD [Opción 5] Diferente
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:network-caching=5000
+http://181.119.177.253:8000/play/a00x/index.m3u8
+
+
+
+#EXTINF:-1 group-title="Películas" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/SpaceLogo.svg/960px-SpaceLogo.svg.png" tvg-name="Space HD" logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/SpaceLogo.svg/960px-SpaceLogo.svg.png" tvg-id="Space.sv",Space HD [Opción 3]
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:network-caching=5000
+http://45.130.161.15:8000/play/a04l/index.m3u8
+#EXTINF:0 type="stream" channelId="2896" group-title="Películas" logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/SpaceLogo.svg/960px-SpaceLogo.svg.png" tvg-name="Space HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/SpaceLogo.svg/960px-SpaceLogo.svg.png" tvg-id="Space.sv",Space HD
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:network-caching=5000
+http://45.228.234.62:8000/play/a06x/index.m3u8
+
+
+
+#EXTINF:-1 group-title="Películas" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/960px-Star_Channel_2020.svg.png" tvg-name="STAR Channel HD" logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/960px-Star_Channel_2020.svg.png",STAR Channel HD
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:network-caching=5000
+http://186.148.196.67:8800/play/a0gx
+#EXTINF:-1 group-title="Películas" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/960px-Star_Channel_2020.svg.png" tvg-name="STAR Channel HD" logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/960px-Star_Channel_2020.svg.png",STAR Channel HD [Opción 2]
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:network-caching=5000
+http://186.148.196.51:8000/play/a01x
+#EXTINF:0 type="stream" channelId="177" group-title="Películas" logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/960px-Star_Channel_2020.svg.png" tvg-name="STAR Channel HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/960px-Star_Channel_2020.svg.png",STAR Channel HD [Opción 3]
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:network-caching=5000
+http://181.224.255.210:8001/play/a0oh/index.m3u8?hls
+#EXTINF:-1 group-title="Películas" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/960px-Star_Channel_2020.svg.png" tvg-name="STAR Channel HD" logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/960px-Star_Channel_2020.svg.png",STAR Channel HD [Opción 6]
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:network-caching=5000
+http://181.143.237.211:85/tsfile/live/1086_1.m3u8?key=txiptv&playlive=1&authid=0
+
+
+
+
+#EXTINF:0 type="stream" channelId="-1" group-title="Películas" logo="https://go.wintv.pe/cache/logos256/FMH_FAMILY.png" tvg-name="FMH Family" tvg-logo="https://go.wintv.pe/cache/logos256/FMH_FAMILY.png",FMH Family
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:network-caching=5000
+http://181.78.21.171:8000/play/a09b/index.m3u8
+#EXTINF:-1 tvg-logo="https://go.wintv.pe/cache/logos256/FMH_FAMILY.png" group-title="Películas" tvg-name="FMH Family" logo="https://go.wintv.pe/cache/logos256/FMH_FAMILY.png",FMH Family [Opción 2]
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:network-caching=5000
+http://201.186.41.99:8001/play/a06h/index.m3u8
+#EXTINF:-1 tvg-logo="https://go.wintv.pe/cache/logos256/FMH_FAMILY.png" group-title="Películas" tvg-name="FMH Family" logo="https://go.wintv.pe/cache/logos256/FMH_FAMILY.png",FMH Family [Opción 3]
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:network-caching=5000
+http://38.3.176.165:15002/play/a039/index.m3u8
+
+
+
+
+#EXTINF:0 type="stream" channelId="-1" group-title="Películas" logo="https://go.wintv.pe/cache/logos256/FMH_MOVIES.png" tvg-name="FMH Movies" tvg-logo="https://go.wintv.pe/cache/logos256/FMH_MOVIES.png",FMH Movies
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:network-caching=5000
+http://45.186.254.75:8000/play/a07j/index.m3u8
+#EXTINF:0 type="stream" channelId="-1" group-title="Películas" logo="https://go.wintv.pe/cache/logos256/FMH_MOVIES.png" tvg-name="FMH Movies" tvg-logo="https://go.wintv.pe/cache/logos256/FMH_MOVIES.png",FMH Movies [Opción 2]
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:network-caching=5000
+http://38.210.105.10:8000/play/a07s/index.m3u8
+#EXTINF:-1 tvg-logo="https://go.wintv.pe/cache/logos256/FMH_MOVIES.png" group-title="Películas" tvg-name="FMH Movies" logo="https://go.wintv.pe/cache/logos256/FMH_MOVIES.png",FMH Movies [Opción 3]
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:network-caching=5000
+http://201.186.41.99:8001/play/a06e/index.m3u8
 
 
 
